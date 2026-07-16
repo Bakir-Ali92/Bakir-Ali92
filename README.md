@@ -16,7 +16,7 @@
 - 🌐 **Full-stack web & mobile developer** specializing in Next.js, React Native, and MongoDB.
 - 💻 Passionate about building resilient architectures, from offline-first mobile apps to custom media retrieval backends.
 - 🐧 Daily driving **Arch Linux** (dwm + Polybar) as my primary development environment.
-- 🏋️ When I'm not writing code, I'm at the gym or playing competitive matches in **Brawlhalla** and **CoD Mobile**.
+- 🏋️ When I'm not writing code, I'm at the gym or playing competitive matches in **CoD Mobile**.
 - 📚 6th-semester Software Engineering student at COMSATS University, Lahore.
 
 ---
