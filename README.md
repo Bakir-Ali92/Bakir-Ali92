@@ -67,7 +67,7 @@
 - Built external blog synchronization and TikTok integrations[cite: 4].
 - **Tech:** Next.js 16, React 19, MongoDB, Tailwind CSS v4, Cloudinary, Resend[cite: 4]
 
-#### 🔹 [Moose Market - Convenience Store Landing Site](#)
+#### 🔹 [Moose Market - Convenience Store Landing Site](https://mooseontherun.com)
 *Next.js 16 + React 19 + Tailwind CSS*
 - Developed a modern marketing website for a gas station and convenience store concept[cite: 3].
 - Built responsive layouts including customer testimonials, an Instagram-style gallery, and a SIPZ promotion page[cite: 3].
@@ -81,7 +81,7 @@
 - Implemented an automated notification workflow for user order confirmation emails.
 - **Tech:** Next.js, MongoDB, Node.js
 
-#### 🔹 [Angel Glow - Client Web App](#)
+#### 🔹 [Angel Glow - Client Web App](https://angelglow.online)
 *Next.js + MongoDB*
 - Built an informational website for an international client in Salalah, Oman.
 - Engineered a custom backend designed to efficiently retrieve heavy media assets (images and videos).
