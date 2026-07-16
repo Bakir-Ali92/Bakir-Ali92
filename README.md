@@ -18,7 +18,6 @@
 - 🐧 Daily driving **Arch Linux** (dwm + Polybar) as my primary development environment.
 - 🏋️ When I'm not writing code, I'm at the gym or playing competitive matches in **Brawlhalla** and **CoD Mobile**.
 - 📚 6th-semester Software Engineering student at COMSATS University, Lahore.
-- 🎯 **Goal:** Land a **software engineering summer 2026 internship** to further grow as a developer.
 
 ---
 
