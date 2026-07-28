@@ -6,7 +6,7 @@
 <!-- Typing Animation -->
 <p align="center">
   <a href="https://github.com/Bakir-Ali92">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=007ACC&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer;Mobile+App+Developer;Arch+Linux+Enthusiast;Software+Engineer+in+Making" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=000026&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer;Mobile+App+Developer;Arch+Linux+Enthusiast;Software+Engineer+in+Making" alt="Typing SVG" />
   </a>
 </p>
 
