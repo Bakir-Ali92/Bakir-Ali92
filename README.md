@@ -139,5 +139,5 @@
 
 <!-- Modern Animated Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=007ACC&height=100&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=118a83&height=100&section=footer"/>
 </p>
