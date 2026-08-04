@@ -61,18 +61,18 @@
 
 #### 🔹 [MR Holdings BTL - Real Estate Platform](https://mrholdingsbtl.com)
 *Next.js 16 + MongoDB + Tailwind CSS v4*
-- Developed a modern Next.js real estate website featuring dynamic property listings and detailed property pages[cite: 4].
-- Implemented an admin login with CMS-style APIs for content management[cite: 4].
-- Integrated MongoDB via Mongoose for data storage and Cloudinary for image optimization and handling[cite: 4].
-- Built external blog synchronization and TikTok integrations[cite: 4].
-- **Tech:** Next.js 16, React 19, MongoDB, Tailwind CSS v4, Cloudinary, Resend[cite: 4]
+- Developed a modern Next.js real estate website featuring dynamic property listings and detailed property pages.
+- Implemented an admin login with CMS-style APIs for content management.
+- Integrated MongoDB via Mongoose for data storage and Cloudinary for image optimization and handling.
+- Built external blog synchronization and TikTok integrations.
+- **Tech:** Next.js 16, React 19, MongoDB, Tailwind CSS v4, Cloudinary, Resend
 
 #### 🔹 [Moose Market - Convenience Store Landing Site](https://mooseontherun.com)
 *Next.js 16 + React 19 + Tailwind CSS*
-- Developed a modern marketing website for a gas station and convenience store concept[cite: 3].
-- Built responsive layouts including customer testimonials, an Instagram-style gallery, and a SIPZ promotion page[cite: 3].
-- Implemented an application form endpoint that utilizes the Resend email API to deliver job applications[cite: 3].
-- **Tech:** Next.js 16, React 19, Tailwind CSS v4, TypeScript, Resend API[cite: 3]
+- Developed a modern marketing website for a gas station and convenience store concept.
+- Built responsive layouts including customer testimonials, an Instagram-style gallery, and a SIPZ promotion page.
+- Implemented an application form endpoint that utilizes the Resend email API to deliver job applications.
+- **Tech:** Next.js 16, React 19, Tailwind CSS v4, TypeScript, Resend API
 
 #### 🔹 [Sipz Cafe - E-Commerce Platform](https://sipzwithatwist.com)
 *Next.js + MongoDB + Node.js*
@@ -94,12 +94,12 @@
 
 #### 🔹 [StoreManager — React Native Expo App](#)
 *React Native + Expo + SQLite*
-- Built a mobile store management app with Expo and local SQLite storage to help small shop owners track inventory, purchase bills, sales, customers, and business performance in one place[cite: 2].
-- Developed a comprehensive sales checkout flow featuring item selection, quantity handling, and profit calculation[cite: 2].
-- Implemented an offline-capable database schema, ensuring the app does not require internet access for core inventory and sales features[cite: 2].
-- Designed detailed reporting dashboards showing sales, profit, top products, and stock alerts[cite: 2].
-- Configured optional cloud synchronization functionality via Supabase[cite: 2].
-- **Tech:** React Native, Expo, SQLite, Supabase[cite: 2]
+- Built a mobile store management app with Expo and local SQLite storage to help small shop owners track inventory, purchase bills, sales, customers, and business performance in one place.
+- Developed a comprehensive sales checkout flow featuring item selection, quantity handling, and profit calculation.
+- Implemented an offline-capable database schema, ensuring the app does not require internet access for core inventory and sales features.
+- Designed detailed reporting dashboards showing sales, profit, top products, and stock alerts.
+- Configured optional cloud synchronization functionality via Supabase.
+- **Tech:** React Native, Expo, SQLite, Supabase
 
 #### 🔹 [Intelligent Restaurant Recommender System (FYP)](#)
 *System Architecture + Full-Stack*
